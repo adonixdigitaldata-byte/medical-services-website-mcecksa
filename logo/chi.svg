@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="100%" height="100%">
+  <!-- Council of Health Insurance (CHI) Official Emblem -->
+  <g fill="none">
+    <!-- Distinctive Circular Protective Health Shield -->
+    <circle cx="100" cy="52" r="38" stroke="#1A568C" stroke-width="5" stroke-dasharray="180 30"/>
+    <circle cx="100" cy="52" r="28" fill="#1A568C" opacity="0.1"/>
+    
+    <!-- Medical Cross with Protective Arc -->
+    <path d="M100,36 L100,68 M84,52 L116,52" stroke="#009688" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="100" cy="52" r="6" fill="#E3BE6F"/>
+  </g>
+  <!-- Arabic: مجلس الضمان الصحي -->
+  <text x="100" y="122" text-anchor="middle" font-family="'Cairo', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="16" fill="#1A568C">مجلس الضمان الصحي</text>
+  <!-- English: CHI -->
+  <text x="100" y="144" text-anchor="middle" font-family="'Montserrat', 'Segoe UI', Arial, sans-serif" font-weight="600" font-size="11" fill="#009688" letter-spacing="3">CHI</text>
+</svg>
