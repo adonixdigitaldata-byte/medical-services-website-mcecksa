@@ -15,9 +15,66 @@
   
   <!-- Basic SEO -->
   <title>Blogs & FAQ | MCE Care Home Healthcare Jeddah</title>
-  <meta name="description" content="Read health insights, post-surgery recovery guides, and answers to FAQs regarding home doctor visits, physiotherapy, and elderly care in Jeddah.">
+  <meta name="description" content="Read medical insights, recovery guides, and answers to FAQs on home doctor visits, physiotherapy, and elderly caregiver care in Jeddah from MCE Care.">
   <meta name="keywords" content="health blogs jeddah, faq home healthcare, elderly care advice saudi arabia">
   <meta name="author" content="MCE Care">
+  <link rel="canonical" href="https://mceccare.com/blogs.html">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MCE Care">
+  <meta property="og:title" content="Blogs & FAQ | MCE Care Home Healthcare Jeddah">
+  <meta property="og:description" content="Read health insights, post-surgery recovery guides, and answers to FAQs regarding home doctor visits, physiotherapy, and elderly care in Jeddah.">
+  <meta property="og:url" content="https://mceccare.com/blogs.html">
+  <meta property="og:image" content="https://mceccare.com/Public/verified_staff_care.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blogs & FAQ | MCE Care Home Healthcare Jeddah">
+  <meta name="twitter:description" content="Read health insights, post-surgery recovery guides, and answers to FAQs regarding home doctor visits, physiotherapy, and elderly care in Jeddah.">
+  <meta name="twitter:image" content="https://mceccare.com/Public/verified_staff_care.png">
+
+  <!-- Schema.org Structured Data (CollectionPage & FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["CollectionPage", "FAQPage"],
+    "name": "Health Insights, Guides & Frequently Asked Questions",
+    "url": "https://mceccare.com/blogs.html",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I book a home visit?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Booking is simple. Select your required service (Physiotherapy, Lab Tests, Doctor Visit, or Caregiver), fill in the quick booking form or contact us directly via WhatsApp. Our medical coordinator will reach out immediately to confirm your preferred schedule and provider details."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are your healthcare providers certified and licensed?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, absolutely. Every healthcare practitioner at MCE Care holds valid, verified licenses from the Saudi Commission for Health Specialties (SCFHS). They undergo rigorous clinical vetting, background verification, and infection control compliance to ensure patient safety."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I choose the gender of the visiting practitioner?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, you can. We fully respect patient cultural preferences and family privacy. We provide qualified male and female physiotherapists, nurses, and technicians upon your request during the booking process."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How quickly can a medical team arrive in Jeddah?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For urgent same-day consultations and routine care across Jeddah, our team typically arrives in under 60 minutes depending on district traffic. You can also easily schedule home visits days or weeks in advance at your family's convenience."
+        }
+      }
+    ]
+  }
+  </script>
 
     <!-- Technical & Crawlability Canonical & Hreflang Tags -->
   <link rel="canonical" href="https://www.mceccare.com/blogs.html">
@@ -62,7 +119,7 @@
   <header class="header" role="banner">
     <div class="container header-container">
       <a href="index.html" class="logo" aria-label="MCE Care Home Page">
-        <img src="Public/presentlogo.png" alt="MCE Care Logo" class="logo-img">
+        <img src="Public/presentlogo.png" alt="MCE Care Logo" class="logo-img" width="64" height="64">
         <span class="logo-text">
           <span class="logo-text-en">MCE Care</span>
           <span class="logo-arabic">الرعاية الطبية</span>
@@ -443,7 +500,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
       </button>
       <div id="modal-form-content">
-        <h2 id="modal-title" class="modal-title" data-i18n="modal_title">Book a Home Visit</h2>
+        <div id="modal-title" class="modal-title" role="heading" aria-level="2" data-i18n="modal_title">Book a Home Visit</div>
         <p class="modal-desc" data-i18n="modal_desc">Fill in the form to notify our medical coordinator and start your booking process.</p>
         <form id="booking-form">
           <div class="form-row">
@@ -500,7 +557,7 @@
         <div class="success-icon-wrapper">
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
         </div>
-        <h2 class="success-title" data-i18n="success_title">Request Received</h2>
+        <div class="success-title" role="heading" aria-level="2" data-i18n="success_title">Request Received</div>
         <p id="success-desc-render" class="success-desc" data-i18n="success_desc"></p>
       </div>
     </div>
