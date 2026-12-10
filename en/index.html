@@ -281,13 +281,200 @@
       <div class="ribbon-baseline-strip" aria-hidden="true"></div>
 
       <div class="header-ribbon-centered-wrap">
-          <a href="#top" class="ribbon-nav-link active">Home</a>
-          <a href="#services" class="ribbon-nav-link">Services</a>
+        <!-- Left S-Curve Transition with Warm Gold Specular Trim -->
+        <svg class="ribbon-curve-transition ribbon-curve-left" viewBox="0 0 64 48" preserveAspectRatio="none" aria-hidden="true">
+          <!-- Dark Teal Fill connecting baseline to ribbon -->
+          <path d="M0,40 C28,40 36,0 64,0 L64,48 L0,48 Z" fill="#0B3D3F"/>
+          <!-- Specular Warm Gold Hairline Accent -->
+          <path d="M0,40 C28,40 36,0 64,0" stroke="#E3BE6F" stroke-width="1.5" stroke-opacity="0.75" fill="none"/>
+        </svg>
+
+        <nav class="ribbon-main-nav ribbon-nav-centered" aria-label="Main Navigation">
+          <ul class="ribbon-nav-links ribbon-links-centered">
+            <!-- Home -->
+            <li class="ribbon-nav-item">
+              <a href="#top" class="ribbon-nav-link active">Home</a>
+            </li>
+
+            <!-- Services (Mega Dropdown) -->
+            <li class="ribbon-nav-item has-dropdown">
+              <a href="#services" class="ribbon-nav-link" aria-haspopup="true" aria-expanded="false">
+                <span>Services</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </a>
+              <div class="nav-mega-dropdown dropdown-services">
+                <div class="mega-dropdown-grid">
+                  <div class="mega-menu-col">
+                    <span class="mega-menu-heading">Core Home Healthcare</span>
+                    <ul class="mega-menu-list">
+                      <li>
+                        <a href="#services" class="mega-menu-card">
+                          <div class="mega-card-icon">🩺</div>
+                          <div class="mega-card-content">
+                            <span class="mega-card-title">Home Nursing &amp; Caregiver</span>
+                            <span class="mega-card-desc">SCFHS-licensed bedside nursing, wound care &amp; post-discharge care.</span>
+                            <span class="mega-card-badge">Starting from SAR 150</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#services" class="mega-menu-card">
+                          <div class="mega-card-icon">⚡</div>
+                          <div class="mega-card-content">
+                            <span class="mega-card-title">Home Physiotherapy</span>
+                            <span class="mega-card-desc">Targeted physical rehabilitation, post-stroke recovery &amp; mobility restoration.</span>
+                            <span class="mega-card-badge">Starting from SAR 200</span>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="mega-menu-col">
+                    <span class="mega-menu-heading">Diagnostics &amp; Consultations</span>
+                    <ul class="mega-menu-list">
+                      <li>
+                        <a href="#services" class="mega-menu-card">
+                          <div class="mega-card-icon">🧪</div>
+                          <div class="mega-card-content">
+                            <span class="mega-card-title">Home Blood Tests &amp; Labs</span>
+                            <span class="mega-card-desc">Accredited sample collection with digital laboratory results within 24 hours.</span>
+                            <span class="mega-card-badge">Starting from SAR 99</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#services" class="mega-menu-card">
+                          <div class="mega-card-icon">👨‍⚕️</div>
+                          <div class="mega-card-content">
+                            <span class="mega-card-title">Doctor Home Visits</span>
+                            <span class="mega-card-desc">Licensed general physician home examinations, prescriptions &amp; clinical triage.</span>
+                            <span class="mega-card-badge">Starting from SAR 200</span>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="mega-menu-highlight">
+                    <div class="mega-highlight-badge">Rapid Clinical Dispatch</div>
+                    <h4 class="mega-highlight-title">Under 60 Mins in Jeddah</h4>
+                    <p class="mega-highlight-desc">MOH registered &amp; SCFHS verified clinicians equipped with sterile single-use kits.</p>
+                    <a href="https://wa.me/966500229901" target="_blank" rel="noopener" class="btn btn-gold btn-small btn-full">Book via WhatsApp</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- Specialized Care -->
+            <li class="ribbon-nav-item has-dropdown">
+              <a href="#elderly-care" class="ribbon-nav-link" aria-haspopup="true" aria-expanded="false">
+                <span>Specialized Care</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </a>
+              <div class="nav-compact-dropdown">
+                <ul class="compact-menu-list">
+                  <li><a href="#elderly-care" class="compact-menu-link"><strong>Elderly Care at Home</strong><span>Daily assistance, vital tracking &amp; companionship</span></a></li>
+                  <li><a href="#elderly-care" class="compact-menu-link"><strong>Post-Operative Recovery</strong><span>Incision care, wound dressing &amp; mobility training</span></a></li>
+                  <li><a href="#elderly-care" class="compact-menu-link"><strong>Bedridden &amp; Palliative Care</strong><span>Long-term dignified clinical support in home comfort</span></a></li>
+                  <li><a href="#elderly-care" class="compact-menu-link"><strong>Chronic Disease Monitoring</strong><span>Hypertension, diabetes &amp; routine medication oversight</span></a></li>
+                </ul>
+              </div>
+            </li>
+
+            <!-- Procedures -->
+            <li class="ribbon-nav-item has-dropdown">
+              <a href="#procedures" class="ribbon-nav-link" aria-haspopup="true" aria-expanded="false">
+                <span>Procedures</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </a>
+              <div class="nav-compact-dropdown">
+                <ul class="compact-menu-list">
+                  <li><a href="#procedures" class="compact-menu-link"><strong>IV &amp; IM Injections</strong><span>Administered with valid physician prescription</span></a></li>
+                  <li><a href="#procedures" class="compact-menu-link"><strong>ECG Recording at Home</strong><span>12-lead portable cardiovascular assessment</span></a></li>
+                  <li><a href="#procedures" class="compact-menu-link"><strong>Vital Signs Monitoring</strong><span>Blood pressure, SpO2, blood sugar &amp; temperature</span></a></li>
+                  <li><a href="#procedures" class="compact-menu-link"><strong>Vaccinations &amp; Routine Shots</strong><span>Administered safely in home comfort</span></a></li>
+                  <li><a href="#procedures" class="compact-menu-link"><strong>Cast Removal &amp; Wound Care</strong><span>Sterile clinical follow-up for orthopedic recovery</span></a></li>
+                  <li><a href="#procedures" class="compact-menu-link"><strong>Postpartum &amp; Infant Support</strong><span>Newborn vitals and post-delivery maternal care</span></a></li>
+                </ul>
+              </div>
+            </li>
+
+            <!-- How to Book -->
+            <li class="ribbon-nav-item has-dropdown">
+              <a href="#journey" class="ribbon-nav-link" aria-haspopup="true" aria-expanded="false">
+                <span>How to Book</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </a>
+              <div class="nav-compact-dropdown">
+                <ul class="compact-menu-list">
+                  <li><a href="#journey" class="compact-menu-link"><strong>Step 1: Contact via WA / Call / Form</strong><span>Reach out via WhatsApp, phone call, or online form</span></a></li>
+                  <li><a href="#journey" class="compact-menu-link"><strong>Step 2: Rapid Doorstep Arrival</strong><span>Clinician arrives across Jeddah in under 60 minutes</span></a></li>
+                  <li><a href="#journey" class="compact-menu-link"><strong>Step 3: Clinical Treatment</strong><span>Hospital-grade procedures carried out safely at home</span></a></li>
+                  <li><a href="#journey" class="compact-menu-link"><strong>Step 4: Care Plan &amp; Records</strong><span>Digital records within 24 hours &amp; follow-up plan</span></a></li>
+                  <li><div class="dropdown-callout"><strong>4-Hour Cancellation Guarantee:</strong> Reschedule or cancel at no charge up to 4 hours before your visit.</div></li>
+                </ul>
+              </div>
+            </li>
+
+            <!-- Compare Care -->
+            <li class="ribbon-nav-item">
+              <a href="#comparison" class="ribbon-nav-link">Compare Care</a>
+            </li>
+
+            <!-- Prices & Insurance -->
+            <li class="ribbon-nav-item has-dropdown">
+              <a href="#prices" class="ribbon-nav-link" aria-haspopup="true" aria-expanded="false">
+                <span>Prices</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </a>
+              <div class="nav-compact-dropdown">
+                <ul class="compact-menu-list">
+                  <li><a href="#prices" class="compact-menu-link"><strong>Transparent Pricing List</strong><span>Home Nursing: SAR 150 &bull; Physio: SAR 200 &bull; Labs: SAR 99</span></a></li>
+                  <li><a href="#prices" class="compact-menu-link"><strong>Insurance Acceptance</strong><span>Working towards direct insurance patient acceptance</span></a></li>
+                  <li><a href="#prices" class="compact-menu-link"><strong>Flexible Payment Methods</strong><span>Cash, Mada, Apple Pay, Visa &amp; Mastercard</span></a></li>
+                </ul>
+              </div>
+            </li>
+
+            <!-- Jeddah Areas -->
+            <li class="ribbon-nav-item has-dropdown">
+              <a href="#areas" class="ribbon-nav-link" aria-haspopup="true" aria-expanded="false">
+                <span>Jeddah Areas</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </a>
+              <div class="nav-compact-dropdown">
+                <ul class="compact-menu-list">
+                  <li><a href="#areas" class="compact-menu-link"><strong>North Jeddah</strong><span>Ash Shati, Al Zahra, Al Rawdah, Al Mohammadiyah &amp; Al Naeem</span></a></li>
+                  <li><a href="#areas" class="compact-menu-link"><strong>Central Jeddah (HQ)</strong><span>Ash Sharafiyah, Al Hamra, Al Andalus &amp; Al Mushrifah</span></a></li>
+                  <li><a href="#areas" class="compact-menu-link"><strong>East &amp; South Jeddah</strong><span>Al Safa, Al Aziziyah, Ar Rehab, Al Baghdadiyah &amp; Al Balad</span></a></li>
+                </ul>
+              </div>
+            </li>
+
+            <!-- Why Choose Us -->
+            <li class="ribbon-nav-item has-dropdown">
+              <a href="#safety" class="ribbon-nav-link" aria-haspopup="true" aria-expanded="false">
+                <span>Why Choose Us</span>
+                <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </a>
+              <div class="nav-compact-dropdown">
+                <ul class="compact-menu-list">
+                  <li><a href="#safety" class="compact-menu-link"><strong>Ministry of Health Licensed</strong><span>Regulated and licensed under Saudi MOH guidelines</span></a></li>
+                  <li><a href="#safety" class="compact-menu-link"><strong>SCFHS Verified Clinicians</strong><span>100% board-certified healthcare professionals</span></a></li>
+                  <li><a href="#safety" class="compact-menu-link"><strong>ISO 9001 &amp; ISO 7101 Standards</strong><span>International Healthcare Quality Management Certified</span></a></li>
+                  <li><a href="#safety" class="compact-menu-link"><strong>Council of Health Insurance</strong><span>CHI accredited for patient safety and billing integrity</span></a></li>
+                </ul>
+              </div>
+            </li>
+
+            <!-- FAQ -->
+            <li class="ribbon-nav-item">
+              <a href="#faq" class="ribbon-nav-link">FAQ</a>
           <a href="/services.html" class="ribbon-nav-link">All Services</a>
           <a href="/about.html" class="ribbon-nav-link">About Us</a>
           <a href="/blogs.html" class="ribbon-nav-link">Blogs</a>
           <a href="/contact.html" class="ribbon-nav-link">Contact Us</a>
-        </div>
+            </li>
+          </ul>
         </nav>
 
         <!-- Right S-Curve Transition with Warm Gold Specular Trim (Mirrored) -->
