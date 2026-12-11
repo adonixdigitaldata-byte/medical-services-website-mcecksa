@@ -40,12 +40,26 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- About Us -->
+  <!-- About Us (Arabic) -->
   <url>
-    <loc>https://www.mceccare.com/about.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://www.mceccare.com/about/</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.mceccare.com/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mceccare.com/en/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.mceccare.com/about/" />
+  </url>
+
+  <!-- About Us (English) -->
+  <url>
+    <loc>https://www.mceccare.com/en/about/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.mceccare.com/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mceccare.com/en/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.mceccare.com/about/" />
   </url>
 
   <!-- Blogs & FAQ Hub -->

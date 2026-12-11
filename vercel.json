@@ -4,6 +4,11 @@
       "source": "/en.html",
       "destination": "/en/",
       "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about/",
+      "permanent": true
     }
   ]
 }
