@@ -9,6 +9,26 @@
       "source": "/about.html",
       "destination": "/about/",
       "permanent": true
+    },
+    {
+      "source": "/blogs.html",
+      "destination": "/en/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-elderly-parents-guide.html",
+      "destination": "/en/blog/elderly-parents-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-home-physiotherapy.html",
+      "destination": "/en/blog/home-physiotherapy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-home-lab-testing.html",
+      "destination": "/en/blog/home-lab-testing/",
+      "permanent": true
     }
   ]
 }
