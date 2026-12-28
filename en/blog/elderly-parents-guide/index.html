@@ -298,7 +298,7 @@
     box-shadow: 0 16px 40px rgba(7, 40, 41, 0.14);
   }
   .article-featured-figure img {
-    width: 100%; aspect-ratio: 16 / 9; max-height: 520px; object-fit: cover; display: block;
+    width: 100%; height: auto !important; aspect-ratio: 16 / 9; max-height: 520px; object-fit: cover; display: block;
   }
   .article-featured-figure figcaption {
     padding: 0.7rem 1.25rem; background: var(--art-cream); color: var(--art-muted);
@@ -567,11 +567,24 @@
     .article-hero { padding: 6.5rem 0 5.25rem; }
     .article-media-band { margin-top: -3.25rem; }
     .article-featured-figure { border-radius: 14px; }
+    .article-featured-figure img { height: auto !important; aspect-ratio: 16 / 9; max-height: 260px; }
     .article-layout-section { padding: 2.2rem 0 3.2rem; }
     .related-grid { grid-template-columns: 1fr; }
     .article-meta-bar { border-radius: 14px; padding: 0.62rem 1rem; }
     .article-meta-sep { display: none; }
     .article-share { flex-direction: column; align-items: flex-start; }
+  }
+  @media (max-width: 400px) {
+    .header-top-container { width: 100% !important; padding-inline: 0.5rem !important; gap: 0.35rem !important; }
+    .header-brand-link { gap: 5px !important; min-width: 0; }
+    .header-brand-logo { width: 30px !important; height: 30px !important; flex-shrink: 0; }
+    .header-brand-name { font-size: 0.84rem !important; white-space: nowrap !important; }
+    .header-utility-group { gap: 0.25rem !important; flex-shrink: 0; }
+    .header-lang-switcher { height: 29px !important; padding: 0.18rem 0.4rem !important; font-size: 0.7rem !important; gap: 3px !important; }
+    .header-lang-switcher svg { width: 13px !important; height: 13px !important; }
+    .btn-one-click-whatsapp { padding: 0.3rem 0.52rem !important; font-size: 0.72rem !important; gap: 4px !important; }
+    .btn-one-click-whatsapp svg { width: 14px !important; height: 14px !important; }
+    .mobile-toggle { padding: 0.3rem !important; }
   }
 
   </style>
