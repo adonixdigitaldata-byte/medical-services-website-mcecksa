@@ -80,6 +80,8 @@
 .mcef-form {
   display: block;
   margin: 0;
+  position: relative;
+  overflow: hidden;
 }
 
 .mcef-grid {
@@ -171,15 +173,22 @@
   min-height: 0;
 }
 
-/* Honeypot (hidden from humans & assistive tech) */
+/* Honeypot (hidden from humans & assistive tech without causing RTL horizontal scroll) */
 .mcef-hp {
-  position: absolute !important;
-  left: -9999px !important;
-  width: 1px !important;
-  height: 1px !important;
+  position: fixed !important;
+  top: 0 !important;
+  inset-inline-start: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
   overflow: hidden !important;
   opacity: 0 !important;
+  visibility: hidden !important;
   pointer-events: none !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
 }
 
 .mcef-actions {
