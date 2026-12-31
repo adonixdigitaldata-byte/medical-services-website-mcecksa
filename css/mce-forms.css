@@ -634,3 +634,83 @@ body.mcef-modal-open {
     grid-template-columns: 1fr !important;
   }
 }
+
+/* ===== Mobile & RTL Alignment Hardening (Arabic Contact & All Pages) ===== */
+.mcef-card {
+  text-align: start;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.mcef-input,
+.mcef-select,
+.mcef-textarea {
+  text-align: start;
+  max-width: 100%;
+  min-width: 0;
+}
+
+[dir="rtl"] .mcef-card,
+[dir="rtl"] .mcef-header,
+[dir="rtl"] .mcef-field,
+[dir="rtl"] .mcef-label,
+[dir="rtl"] .mcef-privacy,
+[dir="rtl"] .mcef-status {
+  text-align: right;
+  direction: rtl;
+}
+
+[dir="rtl"] .mcef-input,
+[dir="rtl"] .mcef-select,
+[dir="rtl"] .mcef-textarea {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .mcef-input::placeholder,
+[dir="rtl"] .mcef-textarea::placeholder {
+  text-align: right;
+}
+
+[dir="rtl"] .mcef-input--ltr {
+  direction: ltr !important;
+  text-align: right !important;
+  unicode-bidi: plaintext;
+}
+
+[dir="rtl"] .mcef-input--ltr::placeholder {
+  direction: ltr;
+  text-align: right;
+}
+
+[dir="ltr"] .mcef-card,
+[dir="ltr"] .mcef-input,
+[dir="ltr"] .mcef-select,
+[dir="ltr"] .mcef-textarea {
+  text-align: left;
+}
+
+.mcef-split-section,
+.mcef-contact-split,
+.mcef-split-form {
+  max-width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+  .mcef-split-form .mcef-card,
+  .mcef-hero-form .mcef-card {
+    padding: 1.1rem 1rem !important;
+    border-radius: 14px;
+  }
+
+  .mcef-split-form .mcef-input,
+  .mcef-split-form .mcef-select,
+  .mcef-split-form .mcef-textarea,
+  .mcef-hero-form .mcef-input,
+  .mcef-hero-form .mcef-select,
+  .mcef-hero-form .mcef-textarea {
+    padding: 0.65rem 0.78rem;
+    font-size: 16px; /* prevents iOS zoom on focus */
+  }
+}

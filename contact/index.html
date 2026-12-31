@@ -1375,7 +1375,55 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="/css/mce-forms.css?v=1">
+  <link rel="stylesheet" href="/css/mce-forms.css?v=2">
+<style>
+    /* Mobile layout hardening for Arabic Contact page */
+    html, body.ct-page {
+      overflow-x: clip;
+    }
+    .ct-page .mcef-contact-split {
+      width: 100%;
+      box-sizing: border-box;
+    }
+    @media (max-width: 640px) {
+      .ct-page main .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-inline: 1rem !important;
+        box-sizing: border-box;
+      }
+      .ct-page .ct-info-card {
+        padding: 1.15rem 1.05rem !important;
+      }
+      .ct-page .ct-section {
+        padding: 2.25rem 0 !important;
+      }
+    }
+    @media (max-width: 480px) {
+      .ct-page .header-brand-block {
+        flex: 0 0 auto !important;
+      }
+      .ct-page .header-brand-logo {
+        width: 38px !important;
+        height: 38px !important;
+      }
+      .ct-page .header-brand-name {
+        font-size: 0.95rem !important;
+        white-space: nowrap !important;
+      }
+      .ct-page .header-brand-sub {
+        display: none !important;
+      }
+      .ct-page .btn-one-click-whatsapp {
+        padding: 0.3rem 0.5rem !important;
+        font-size: 0.72rem !important;
+      }
+      .ct-page .header-top-container {
+        gap: 0.35rem !important;
+        padding-inline: 0.6rem !important;
+      }
+    }
+</style>
 </head>
 <body class="ct-page">
 
@@ -1651,7 +1699,7 @@
             <span class="ct-icon-box" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
             </span>
-            <p class="ct-info-label">الجوال وWhatsApp</p>
+            <p class="ct-info-label">الجوال و <bdi dir="ltr">WhatsApp</bdi></p>
             <a href="tel:+966500229901" class="ct-info-value" data-analytics="click_call">+966 50 022 9901</a>
             <div class="ct-info-actions">
               <a href="tel:+966500229901" class="ct-mini-link" data-analytics="click_call">اتصال</a>
