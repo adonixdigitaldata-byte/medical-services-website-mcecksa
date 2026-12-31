@@ -1,0 +1,9 @@
+{
+  "name": "mceccare-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MCE Care static website with Vercel SMTP form handler",
+  "dependencies": {
+    "nodemailer": "^6.10.0"
+  }
+}

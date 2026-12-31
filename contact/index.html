@@ -1375,6 +1375,7 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/css/mce-forms.css?v=1">
 </head>
 <body class="ct-page">
 
@@ -1702,55 +1703,7 @@
         <div class="ct-main-grid">
           <!-- Enquiry Form -->
           <div class="ct-panel">
-            <h2>اطلب زيارة رعاية صحية منزلية</h2>
-            <p class="ct-panel-intro">أدخل بياناتك أدناه، وسيتواصل معك فريقنا لمناقشة احتياجاتك وترتيب موعد الزيارة.</p>
-
-            <form id="mce-enquiry-form" class="ct-form" novalidate>
-              <div class="ct-form-row">
-                <div class="ct-field">
-                  <label for="full-name">الاسم الكامل</label>
-                  <input type="text" id="full-name" name="fullName" class="ct-input" placeholder="الاسم الكامل" autocomplete="name" required />
-                </div>
-                <div class="ct-field">
-                  <label for="mobile-number">رقم الجوال</label>
-                  <input type="tel" id="mobile-number" name="mobileNumber" class="ct-input" placeholder="+966 5X XXX XXXX" autocomplete="tel" required />
-                </div>
-              </div>
-
-              <div class="ct-form-row">
-                <div class="ct-field">
-                  <label for="email-address">البريد الإلكتروني (اختياري)</label>
-                  <input type="email" id="email-address" name="email" class="ct-input" placeholder="you@example.com" autocomplete="email" />
-                </div>
-                <div class="ct-field">
-                  <label for="select-service">اختر الخدمة</label>
-                  <select id="select-service" name="service" class="ct-select" required>
-                    <option value="" disabled selected>اختر الخدمة المطلوبة</option>
-                    <option value="Home Nursing &amp; Caregiver">التمريض المنزلي ومقدمو الرعاية</option>
-                    <option value="Home Physiotherapy">العلاج الطبيعي المنزلي</option>
-                    <option value="Home Laboratory Test">التحاليل الطبية المنزلية</option>
-                    <option value="Home Doctor Visit">زيارة الطبيب المنزلية</option>
-                    <option value="General Enquiry">استفسار عام</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="ct-field">
-                <label for="enquiry-message">الرسالة (اختياري)</label>
-                <textarea id="enquiry-message" name="message" class="ct-textarea" placeholder="اليوم المفضل، الحي في جدة، أو أي استفسار عام"></textarea>
-              </div>
-
-              <div class="ct-form-submit-row">
-                <button type="submit" class="ct-btn ct-btn-teal" data-analytics="submit_contact_enquiry">
-                  إرسال الطلب
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-                </button>
-              </div>
-
-              <p class="ct-privacy-note">تُستخدم بياناتك للرد على استفسارك فقط. يُرجى تجنب تضمين معلومات طبية حساسة.</p>
-
-              <div id="ct-form-status" class="ct-form-status" role="status" aria-live="polite"></div>
-            </form>
+            <div data-mce-form="enquiry"></div>
           </div>
 
           <!-- Location -->
@@ -1966,137 +1919,8 @@
       </div>
     </footer>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      // Enquiry form handler: validates and opens pre-filled WhatsApp message
-      var form = document.getElementById('mce-enquiry-form');
-      var statusEl = document.getElementById('ct-form-status');
-      if (form && statusEl) {
-        form.addEventListener('submit', function(e) {
-          e.preventDefault();
-          var name = document.getElementById('full-name').value.trim();
-          var mobile = document.getElementById('mobile-number').value.trim();
-          var email = document.getElementById('email-address').value.trim();
-          var service = document.getElementById('select-service').value;
-          var message = document.getElementById('enquiry-message').value.trim();
-
-          statusEl.className = 'ct-form-status';
-          if (!name || !mobile || !service) {
-            statusEl.textContent = 'Please enter your full name, mobile number and select a service.';
-            statusEl.classList.add('is-visible', 'is-error');
-            return;
-          }
-
-          var lines = [
-            'Hello MCE Care, I would like to request a home healthcare visit in Jeddah.',
-            'Full Name: ' + name,
-            'Mobile Number: ' + mobile,
-            'Service: ' + service
-          ];
-          if (email) lines.push('Email: ' + email);
-          if (message) lines.push('Message: ' + message);
-
-          var waUrl = 'https://wa.me/966500229901?text=' + encodeURIComponent(lines.join('\n'));
-
-          if (typeof gtag === 'function') {
-            gtag('event', 'click_whatsapp', { event_category: 'contact_form', event_label: service });
-          }
-
-          statusEl.innerHTML = 'Thank you, ' + name.replace(/[<>&]/g, '') + '. Your enquiry is ready to send on WhatsApp. If it does not open automatically, <a href="' + waUrl + '" target="_blank" rel="noopener">click here to send on WhatsApp</a>.';
-          statusEl.classList.add('is-visible');
-          window.open(waUrl, '_blank', 'noopener');
-        });
-      }
-
-      // GA4 tracking for click events
-      document.querySelectorAll('[data-analytics]').forEach(function(el) {
-        el.addEventListener('click', function() {
-          var ev = el.getAttribute('data-analytics');
-          if (typeof gtag === 'function' && ev) {
-            gtag('event', ev, { event_category: 'contact_page', event_label: el.getAttribute('href') || el.textContent.trim() });
-          }
-        });
-      });
-
-      // Footer IntersectionObserver for mrf-in
-      var footerRoot = document.querySelector('.mrf-root');
-      if (footerRoot) {
-        var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (reducedMotion || !('IntersectionObserver' in window)) {
-          footerRoot.classList.add('mrf-in');
-        } else {
-          var io = new IntersectionObserver(function(entries) {
-            entries.forEach(function(entry) {
-              if (entry.isIntersecting) {
-                footerRoot.classList.add('mrf-in');
-                io.disconnect();
-              }
-            });
-          }, { threshold: 0.05 });
-          io.observe(footerRoot);
-        }
-      }
-
-      // Footer form handler (WhatsApp fallback)
-      var footerForm = document.querySelector('.mrf-form');
-      if (footerForm) {
-        footerForm.addEventListener('submit', function(e) {
-          e.preventDefault();
-          var input = footerForm.querySelector('input');
-          var btn = footerForm.querySelector('.mrf-send');
-          var val = input ? input.value.trim() : '';
-          var isSaudiPhone = /^(?:\+?966|0)?5\d{8}$/.test(val.replace(/[\s\-()]/g, ''));
-          var isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
-          if (!isSaudiPhone && !isEmail) {
-            if (input) input.focus();
-            return;
-          }
-          if (btn) btn.setAttribute('data-state', 'loading');
-          setTimeout(function() {
-            if (btn) btn.setAttribute('data-state', 'done');
-            window.open('https://wa.me/966500229901?text=' + encodeURIComponent(val), '_blank', 'noopener');
-          }, 300);
-        });
-      }
-
-      // Escape key closes mobile drawer
-      var burger = document.querySelector('.mobile-toggle');
-      var drawer = document.getElementById('mobile-nav-menu');
-      if (burger && drawer) {
-        document.addEventListener('keydown', function(e) {
-          if (e.key === 'Escape' && drawer.classList.contains('open')) {
-            drawer.classList.remove('open');
-            burger.setAttribute('aria-expanded', 'false');
-          }
-        });
-      }
-
-      // Desktop Services dropdown hover/click support
-      var dropdownItems = document.querySelectorAll('.ribbon-nav-item.has-dropdown');
-      dropdownItems.forEach(function(item) {
-        var trigger = item.querySelector('.ribbon-nav-link');
-        if (!trigger) return;
-        item.addEventListener('mouseenter', function() {
-          trigger.setAttribute('aria-expanded', 'true');
-        });
-        item.addEventListener('mouseleave', function() {
-          item.classList.remove('is-open');
-          trigger.setAttribute('aria-expanded', 'false');
-        });
-        document.addEventListener('click', function(e) {
-          if (!item.contains(e.target)) {
-            item.classList.remove('is-open');
-            trigger.setAttribute('aria-expanded', 'false');
-          }
-        });
-        trigger.addEventListener('click', function(e) {
-          e.preventDefault();
-          var isOpen = item.classList.toggle('is-open');
-          trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-      });
-    });
-  </script>
+  
   <script type="module" src="/assets/main-Dvs8wyqK.js"></script>
+  <script src="/js/mce-forms.js?v=1" defer></script>
 </body>
 </html>

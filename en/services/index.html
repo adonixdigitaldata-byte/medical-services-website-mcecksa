@@ -132,6 +132,7 @@
 </style>
 <style>.header-top-container{max-width:1260px!important;margin-inline:auto!important;padding-inline:1.5rem!important}</style>
 <style>@media(max-width:768px){.floating-whatsapp-btn{display:flex!important;bottom:20px!important;right:20px!important}}</style>
+  <link rel="stylesheet" href="/css/mce-forms.css?v=1">
 </head>
 <body class="bg-surface text-on-surface antialiased">
 <header class="header site-header-two-tier">
@@ -799,6 +800,14 @@
       </div>
     </section>
 
+    
+    <!-- MCE Care Reusable Booking Form (Form A) -->
+    <section class="mcef-section" aria-label="Home Healthcare Booking Form">
+      <div class="mcef-container">
+        <div data-mce-form="booking"></div>
+      </div>
+    </section>
+
     <!-- 8. Final CTA -->
     <section class="bg-primary-container text-on-primary py-16">
       <div class="max-w-4xl mx-auto px-6 text-center space-y-5">
@@ -1012,5 +1021,6 @@
       cards.forEach((c) => io.observe(c));
     });
   </script>
+  <script src="/js/mce-forms.js?v=1" defer></script>
 </body>
 </html>
