@@ -366,3 +366,271 @@ body.mcef-modal-open {
     max-height: calc(100vh - 1.25rem);
   }
 }
+
+/* ===== Revised 60% / 40% Two-Column Top Section Layout ===== */
+.mcef-split-section {
+  padding: clamp(2rem, 4vw, 3rem) 0;
+  background: #f5f7f6;
+  border-bottom: 1px solid rgba(11, 61, 63, 0.08);
+  position: relative;
+  z-index: 2;
+}
+
+.mcef-split-section--surface {
+  background: #ffffff;
+}
+
+.mcef-split-container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  box-sizing: border-box;
+}
+
+.mcef-split-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 4fr);
+  gap: clamp(1.5rem, 3vw, 2.75rem);
+  align-items: center;
+}
+
+.mcef-split-grid--top {
+  align-items: start;
+}
+
+.mcef-split-copy {
+  min-width: 0;
+  color: #163031;
+}
+
+.mcef-split-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #a07a24;
+  margin-bottom: 0.55rem;
+}
+
+.mcef-split-heading {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-weight: 800;
+  line-height: 1.22;
+  color: #0b3d3f;
+}
+
+.mcef-split-text {
+  margin: 0 0 1.15rem;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #415859;
+  max-width: 58ch;
+}
+
+.mcef-split-points {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.35rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 1.2rem;
+}
+
+.mcef-split-points li {
+  position: relative;
+  padding-inline-start: 1.35rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #0b3d3f;
+  line-height: 1.4;
+}
+
+.mcef-split-points li::before {
+  content: "✓";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  color: #16a34a;
+  font-weight: 800;
+}
+
+.mcef-split-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.mcef-split-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.72rem 1.3rem;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.mcef-split-btn:hover {
+  transform: translateY(-1px);
+}
+
+.mcef-split-btn--call {
+  background: #0b3d3f;
+  color: #ffffff;
+}
+
+.mcef-split-btn--call:hover {
+  background: #072627;
+}
+
+.mcef-split-btn--wa {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.mcef-split-btn--wa:hover {
+  background: #15803d;
+}
+
+[dir="rtl"] .mcef-split-btn--call,
+[dir="rtl"] .mcef-split-btn--wa {
+  display: inline-flex !important;
+  direction: rtl !important;
+  text-align: center !important;
+  unicode-bidi: isolate !important;
+}
+
+.mcef-split-form {
+  min-width: 0;
+}
+
+/* Compact card variant for 40% right column */
+.mcef-split-form .mcef-card,
+.mcef-hero-form .mcef-card {
+  padding: 1.35rem 1.45rem;
+  border-radius: 16px;
+  box-shadow: 0 14px 36px rgba(7, 38, 39, 0.12);
+}
+
+.mcef-split-form .mcef-header,
+.mcef-hero-form .mcef-header {
+  margin-bottom: 0.9rem;
+}
+
+.mcef-split-form .mcef-title,
+.mcef-hero-form .mcef-title {
+  font-size: 1.18rem;
+  margin-bottom: 0.25rem;
+}
+
+.mcef-split-form .mcef-desc,
+.mcef-hero-form .mcef-desc {
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.mcef-split-form .mcef-grid,
+.mcef-hero-form .mcef-grid {
+  gap: 0.65rem 0.75rem;
+}
+
+.mcef-split-form .mcef-label,
+.mcef-hero-form .mcef-label {
+  font-size: 0.8rem;
+}
+
+.mcef-split-form .mcef-input,
+.mcef-split-form .mcef-select,
+.mcef-split-form .mcef-textarea,
+.mcef-hero-form .mcef-input,
+.mcef-hero-form .mcef-select,
+.mcef-hero-form .mcef-textarea {
+  padding: 0.56rem 0.75rem;
+  font-size: 0.88rem;
+  border-radius: 8px;
+}
+
+.mcef-split-form .mcef-textarea,
+.mcef-hero-form .mcef-textarea {
+  min-height: 68px;
+}
+
+.mcef-split-form .mcef-actions,
+.mcef-hero-form .mcef-actions {
+  margin-top: 0.8rem;
+}
+
+.mcef-split-form .mcef-submit,
+.mcef-hero-form .mcef-submit {
+  width: 100%;
+  padding: 0.72rem 1.25rem;
+  font-size: 0.92rem;
+  min-height: 42px;
+}
+
+.mcef-split-form .mcef-privacy,
+.mcef-hero-form .mcef-privacy {
+  margin-top: 0.55rem;
+  font-size: 0.74rem;
+  line-height: 1.4;
+}
+
+/* Blog article hero adapted to 60/40 two-column */
+.article-hero .mcef-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 4fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+.article-hero .mcef-hero-grid .article-hero-inner {
+  max-width: none;
+  margin: 0;
+}
+
+.mcef-hero-form {
+  min-width: 0;
+}
+
+@media (max-width: 960px) {
+  .mcef-split-grid,
+  .article-hero .mcef-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .mcef-split-points {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Contact page top 60/40 layout (existing info cards 60% | Form B 40%) */
+.mcef-contact-split {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 4fr);
+  gap: clamp(1.5rem, 3vw, 2.25rem);
+  align-items: start;
+}
+
+.mcef-contact-split .ct-info-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  margin-top: 0 !important;
+}
+
+@media (max-width: 960px) {
+  .mcef-contact-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .mcef-contact-split .ct-info-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
